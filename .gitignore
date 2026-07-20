@@ -1,0 +1,6 @@
+__pycache__/*
+.vs/
+geocache.txt
+unused.txt
+entry_config.ini
+config.py
